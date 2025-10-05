@@ -1,0 +1,12 @@
+# Node / Angular
+node_modules/
+dist/
+out-tsc/
+.angular/
+
+# .NET Core
+bin/
+obj/
+*.db
+*.user
+*.vs
